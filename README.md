@@ -1,6 +1,6 @@
 # AI Product MVP: LLMs and Prompt Engineering (Week 9)
 
-**Course:** Introduction to Applied AI | BS 8th Semester | Department of Electronics
+**Course:** Introduction to Applied AI | PHD second semester | Department of Electronics
 **Project 3:** AI Product MVP (team lab) | **Platform:** Kaggle Notebook (no GPU)
 
 > Team: _add member names here_
