@@ -182,5 +182,3 @@ Each member answers in their own words under their name. Numerical answers from 
 - **Q3:** 500 users × 10 queries × 30 days at 1,000 input and 200 output tokens costs USD 120 per month.
 - **Q5:** v2 17/20 = 0.85 ± 0.16 and v1 15/20 = 0.75 ± 0.19. The intervals overlap heavily, so v2 cannot be called better from this data.
 
-### Member: ______
-Q2 · Q4 · Q6 answers here.
